@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة decord للغة APL
 
 مكتبة decord للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `decord`.
